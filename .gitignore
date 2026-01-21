@@ -1,0 +1,18 @@
+# Python
+ai_model/venv/
+__pycache__/
+*.pyc
+
+# Node.js
+backend_node/node_modules/
+
+# Flutter
+frontend_flutter/plant_diagnostic_app/build/
+frontend_flutter/plant_diagnostic_app/.dart_tool/
+
+# Environnement
+.env
+
+# OS
+.DS_Store
+Thumbs.db
